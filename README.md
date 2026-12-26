@@ -1,5 +1,7 @@
 # Hps2 — HarmonyOS 上的 PS2 模拟器
 
+> **Anthropic / Claude 使用声明：** 请参阅 [使用意愿声明](ANTHROPIC-NOTICE.md)。该声明不改变现有许可证。
+
 基于 [ARMSX2](https://github.com/ARMSX2/ARMSX2)（PCSX2 的原生 ARM64 JIT fork）
 移植到 HarmonyOS / OpenHarmony。
 
